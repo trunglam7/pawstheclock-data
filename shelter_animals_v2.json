@@ -1,6 +1,6 @@
 {
-    "scraped_at": "2026-11-29T00:00:01.909622",
-    "total_animals": 28,
+    "scraped_at": "2026-11-29T00:00:04.645218",
+    "total_animals": 50,
     "shelters": {
         "western_riverside_county": {
             "shelter_name": "Western Riverside County/City Animal Shelter",
@@ -231,6 +231,190 @@
                     "id": "A1847341",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1847341",
                     "image_link": "https://24petconnect.com/image/715544100"
+                }
+            ]
+        },
+        "coachella_valley": {
+            "shelter_name": "Coachella Valley Animal Campus",
+            "city": "Thousand Palms",
+            "state": "CA",
+            "total_animals": 22,
+            "animals": [
+                {
+                    "name": "Edison",
+                    "breed": "TERRIER",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo exposed, needs immediate exit cvacrescue@rivco.Org | Days Out: 9",
+                    "id": "A1947659",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1947659",
+                    "image_link": "https://24petconnect.com/image/719319928"
+                },
+                {
+                    "name": "Newton",
+                    "breed": "TERRIER",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo exposed, needs immediate exit cvacrescue@rivco.Org | Days Out: 9",
+                    "id": "A1947662",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1947662",
+                    "image_link": "https://24petconnect.com/image/719319932"
+                },
+                {
+                    "name": "Champ",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Champ is not doing well in shelter environment. Can you help Champ? Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 17",
+                    "id": "A1946339",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1946339",
+                    "image_link": "https://24petconnect.com/image/718725411"
+                },
+                {
+                    "name": "Snoopy",
+                    "breed": "German Shepherd Dog",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo exposed, needs immediate exit cvacrescue@rivco.Org | Days Out: 17",
+                    "id": "A1946343",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1946343",
+                    "image_link": "https://24petconnect.com/image/720684324"
+                },
+                {
+                    "name": "Poppy",
+                    "breed": "SHEPHERD",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Poppy is not doing well in shelter environment. Can you help Poppy? Cvacrescue@rivco.Org | Days Out: 24",
+                    "id": "A1944062",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1944062",
+                    "image_link": "https://24petconnect.com/image/719514032"
+                },
+                {
+                    "name": "Sweetie",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Sweetie is not doing well in shelter environment. Can you help Sweetie? Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 33",
+                    "id": "A1943988",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1943988",
+                    "image_link": "https://24petconnect.com/image/716602900"
+                },
+                {
+                    "name": "Baker",
+                    "breed": "SHEPHERD",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo exposed, needs immediate exit cvacrescue@rivco.Org | Days Out: 38",
+                    "id": "A1943236",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1943236",
+                    "image_link": "https://24petconnect.com/image/720671493"
+                },
+                {
+                    "name": "Benji",
+                    "breed": "German Shepherd Dog",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Benji has a documented bite history. Needs immediate exit. Can you help? Cvacrescue@rivco.Org | Days Out: 39",
+                    "id": "A1943096",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1943096",
+                    "image_link": "https://24petconnect.com/image/714616213"
+                },
+                {
+                    "name": "Olive",
+                    "breed": "Labrador Retriever",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo positive, needs immediate exit cvacrescue@rivco.Org | Days Out: 44",
+                    "id": "A1942317",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1942317",
+                    "image_link": "https://24petconnect.com/image/720601475"
+                },
+                {
+                    "name": "Saturn",
+                    "breed": "Weimaraner",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Saturn has a documented bite history. Needs immediate exit. Can you help Saturn? Cvacrescue@rivco.Org | Days Out: 50",
+                    "id": "A1936766",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1936766",
+                    "image_link": "https://24petconnect.com/image/714587531"
+                },
+                {
+                    "name": "Celeste",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Celeste? Celeste is not doing well in shelter environment. Celeste is unable to be co-housed. Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 51",
+                    "id": "A1941214",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1941214",
+                    "image_link": "https://24petconnect.com/image/714231093"
+                },
+                {
+                    "name": "Vinny",
+                    "breed": "German Shepherd Dog",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Vinny is not doing well in shelter environment. Can you help Vinny? Cvacrescue@rivco.Org | Days Out: 54",
+                    "id": "A1932477",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1932477",
+                    "image_link": "https://24petconnect.com/image/710716827"
+                },
+                {
+                    "name": "Seal",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Seal is not doing well in shelter environment. Can you help Seal? Cvacrescue@rivco.Org | Days Out: 59",
+                    "id": "A1938102",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1938102",
+                    "image_link": "https://24petconnect.com/image/717778840"
+                },
+                {
+                    "name": "Flinn",
+                    "breed": "German Shepherd Dog",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Flinn is not doing well in shelter environment. Can you help Flinn? Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 59",
+                    "id": "A1940001",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1940001",
+                    "image_link": "https://24petconnect.com/image/717201644"
+                },
+                {
+                    "name": "Goliath",
+                    "breed": "Labrador Retriever",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Goliath? He is not doing well in shelter/kennel environment Goliath needs help from a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 61",
+                    "id": "A1939537",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1939537",
+                    "image_link": "https://24petconnect.com/image/713872726"
+                },
+                {
+                    "name": "Hopper",
+                    "breed": "Siberian Husky",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Hopper is not doing well in shelter environment. Can you help Hopper? Cvacrescue@rivco.Org | Days Out: 68",
+                    "id": "A1938554",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1938554",
+                    "image_link": "https://24petconnect.com/image/711071933"
+                },
+                {
+                    "name": "Goomba",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Goomba? Goomba is currently kenneled alone he needs help from a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 68",
+                    "id": "A1926114",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1926114",
+                    "image_link": "https://24petconnect.com/image/719496908"
+                },
+                {
+                    "name": "Rosie",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Rosie? Rosie needs help from a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 94",
+                    "id": "A1934509",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1934509",
+                    "image_link": "https://24petconnect.com/image/719996432"
+                },
+                {
+                    "name": "Apollo",
+                    "breed": "SHEPHERD",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Can you help Apollo? Apollo is not doing well in shelter/kennel environment. Apollo is looking for a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 100",
+                    "id": "A1896703",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1896703",
+                    "image_link": "https://24petconnect.com/image/706992350"
+                },
+                {
+                    "name": "Bronco",
+                    "breed": "SHEPHERD",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Bronco? Bronco is not doing well in shelter/kennel environment. Cvacrescue@rivco.Org | Days Out: 149",
+                    "id": "A1926110",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1926110",
+                    "image_link": "https://24petconnect.com/image/719996431"
+                },
+                {
+                    "name": "Ivy",
+                    "breed": "Pit Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Can you help Ivy? Ivy needs help from a dedicated adopter or rescue. Ivy is not doing well in shelter environment. Cvacrescue@rivco.Org | Days Out: 198",
+                    "id": "A1917166",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1917166",
+                    "image_link": "https://24petconnect.com/image/710156325"
+                },
+                {
+                    "name": "Tommy Pickles",
+                    "breed": "Bull Terrier",
+                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help tommy? Tommy needs help finding immediate placement through adoption or rescue. Tommy has a documented bite history. Cvacrescue@rivco.Org | Days Out: 312",
+                    "id": "A1896701",
+                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1896701",
+                    "image_link": "https://24petconnect.com/image/717572117"
                 }
             ]
         }
