@@ -1,41 +1,25 @@
 {
-    "scraped_at": "2026-12-03T00:00:08.486793",
-    "total_animals": 68,
+    "scraped_at": "2026-12-14T00:00:03.580251",
+    "total_animals": 20,
     "shelters": {
         "western_riverside_county": {
             "shelter_name": "Western Riverside County/City Animal Shelter",
             "city": "Riverside",
             "state": "CA",
-            "total_animals": 27,
+            "total_animals": 20,
             "animals": [
                 {
                     "name": "Snoopy",
                     "breed": "Australian Shepherd",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Parvo positive can you help? Transferdas@rivco.Org | Days Out: 2",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Parvo positive can you help? Transferdas@rivco.Org | Days Out: 13",
                     "id": "A1948801",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1948801",
                     "image_link": "https://24petconnect.com/image/721349613"
                 },
                 {
-                    "name": "Fren",
-                    "breed": "Dogo Argentino",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical can you help? Transferdas@rivco.Org | Days Out: 9",
-                    "id": "A1948150",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1948150",
-                    "image_link": "https://24petconnect.com/image/720145849"
-                },
-                {
-                    "name": "Clarabelle",
-                    "breed": "Bulldog",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical - severe hip dysplasia and orthopedic abnormalities in the hind paws. Can you help? Transferdas@rivco.Org | Days Out: 14",
-                    "id": "A1947542",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1947542",
-                    "image_link": "https://24petconnect.com/image/720070100"
-                },
-                {
                     "name": "Tootsie",
                     "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical can you help? Transferdas@rivco.Org | Days Out: 16",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical can you help? Transferdas@rivco.Org | Days Out: 27",
                     "id": "A1947100",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1947100",
                     "image_link": "https://24petconnect.com/image/719002347"
@@ -43,530 +27,146 @@
                 {
                     "name": "Sebastian",
                     "breed": "Siberian Husky",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 18",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: **Commitment rcvd - pending pickup** ***deadline. Must exit shelter by thursday 12/10 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 29",
                     "id": "A1936178",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1936178",
                     "image_link": "https://24petconnect.com/image/715760923"
                 },
                 {
-                    "name": "Thor",
-                    "breed": "Cane Corso",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: ***Deadline. Must exit shelter by 5pm tue 12/1*** old fracture can you help? Transferdas@rivco.Org | Days Out: 19",
-                    "id": "A1946585",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1946585",
-                    "image_link": "https://24petconnect.com/image/720101996"
-                },
-                {
                     "name": "Muttias",
                     "breed": "Siberian Husky",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Severe medical needs immediate exit transferdas@rivco.Org | Days Out: 21",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Severe medical needs immediate exit transferdas@rivco.Org | Days Out: 32",
                     "id": "A1946282",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1946282",
                     "image_link": "https://24petconnect.com/image/719009338"
                 },
                 {
-                    "name": "Clementine",
-                    "breed": "Rottweiler",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 21",
-                    "id": "A1710169",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1710169",
-                    "image_link": "https://24petconnect.com/image/721349621"
+                    "name": "Cersei",
+                    "breed": "SHEPHERD",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by tuesday 12/15 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 32",
+                    "id": "A1946353",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1946353",
+                    "image_link": "https://24petconnect.com/image/722618166"
                 },
                 {
-                    "name": "Benny",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 22",
-                    "id": "A1946189",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1946189",
-                    "image_link": "https://24petconnect.com/image/721353284"
-                },
-                {
-                    "name": "Blu",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical can you help? Transferdas@rivco.Org | Days Out: 24",
-                    "id": "A1898929",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1898929",
-                    "image_link": "https://24petconnect.com/image/721010396"
+                    "name": "Nova",
+                    "breed": "German Shepherd Dog",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by wednesday 12/16 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 34",
+                    "id": "A1912051",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1912051",
+                    "image_link": "https://24petconnect.com/image/722618171"
                 },
                 {
                     "name": "Max",
                     "breed": "Belgian Malinois",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 25",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by thursday 12/10 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 36",
                     "id": "A1945869",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1945869",
                     "image_link": "https://24petconnect.com/image/721353292"
                 },
                 {
-                    "name": "Ursula",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 25",
-                    "id": "A1945887",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1945887",
-                    "image_link": "https://24petconnect.com/image/721349626"
-                },
-                {
-                    "name": "Athena",
-                    "breed": "Labrador Retriever",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 35",
-                    "id": "A1828310",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1828310",
-                    "image_link": "https://24petconnect.com/image/717777695"
-                },
-                {
                     "name": "Maddox",
                     "breed": "German Shepherd Dog",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior - can you help? Transferdas@rivco.Org | Days Out: 36",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior - can you help? Transferdas@rivco.Org | Days Out: 47",
                     "id": "A1922718",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1922718",
                     "image_link": "https://24petconnect.com/image/717094259"
                 },
                 {
-                    "name": "Sasha",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by 5pm thur 12/3*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 38",
-                    "id": "A1896416",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1896416",
-                    "image_link": "https://24petconnect.com/image/720070133"
-                },
-                {
-                    "name": "Snoop",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 38",
-                    "id": "A1943729",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1943729",
-                    "image_link": "https://24petconnect.com/image/717414159"
-                },
-                {
-                    "name": "Mango",
-                    "breed": "Rottweiler",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical - grade 4/6 systolic heart murmur. Can you help? Transferdas@rivco.Org | Days Out: 38",
-                    "id": "A1943774",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1943774",
-                    "image_link": "https://24petconnect.com/image/721353298"
-                },
-                {
-                    "name": "Hoss",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by 5pm wed 12/2*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 40",
-                    "id": "A1943606",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1943606",
-                    "image_link": "https://24petconnect.com/image/720070122"
+                    "name": "Otis",
+                    "breed": "German Shepherd Dog",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by tuesday 12/15 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 49",
+                    "id": "A1943699",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1943699",
+                    "image_link": "https://24petconnect.com/image/719136487"
                 },
                 {
                     "name": "Maximus",
                     "breed": "Alaskan Husky",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical - senior. Can you help? Transferdas@rivco.Org. | Days Out: 41",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical - senior. Can you help? Transferdas@rivco.Org. | Days Out: 52",
                     "id": "A1943454",
                     "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1943454",
                     "image_link": "https://24petconnect.com/image/717414154"
                 },
                 {
-                    "name": "Mimi",
-                    "breed": "Labrador Retriever",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by 5pm thur 12/3*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 50",
-                    "id": "A1941934",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1941934",
-                    "image_link": "https://24petconnect.com/image/714552013"
-                },
-                {
-                    "name": "Ladybug",
-                    "breed": "Australian Cattle Dog",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 51",
-                    "id": "A1941665",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1941665",
-                    "image_link": "https://24petconnect.com/image/721349614"
-                },
-                {
-                    "name": "Gunner",
-                    "breed": "German Shepherd Dog",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical can you help? Transferdas@rivco.Org | Days Out: 54",
-                    "id": "A1941336",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1941336",
-                    "image_link": "https://24petconnect.com/image/717094243"
-                },
-                {
-                    "name": "Jj",
-                    "breed": "Belgian Malinois",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Medical - underage puppy with persistent right head tilt. Can you help? Transferdas@rivco.Org | Days Out: 56",
-                    "id": "A1941084",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1941084",
-                    "image_link": "https://24petconnect.com/image/721419363"
-                },
-                {
-                    "name": "Celery",
-                    "breed": "Weimaraner",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Litter of pups nursing with mom (a1939944) | Days Out: 63",
-                    "id": "A1939934",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1939934",
-                    "image_link": "https://24petconnect.com/image/721427147"
-                },
-                {
-                    "name": "Momsie",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: MEDICAL | Comments: Mother nursing puppies | Days Out: 63",
-                    "id": "A1939944",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1939944",
-                    "image_link": "https://24petconnect.com/image/721412095"
-                },
-                {
-                    "name": "Lucy",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 72",
-                    "id": "A1936923",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1936923",
-                    "image_link": "https://24petconnect.com/image/721353286"
-                },
-                {
-                    "name": "Titan",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by 5pm thur 12/3*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 72",
-                    "id": "A1938490",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1938490",
-                    "image_link": "https://24petconnect.com/image/712317748"
-                }
-            ]
-        },
-        "coachella_valley": {
-            "shelter_name": "Coachella Valley Animal Campus",
-            "city": "Thousand Palms",
-            "state": "CA",
-            "total_animals": 21,
-            "animals": [
-                {
-                    "name": "Champ",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Champ is not doing well in shelter environment. Can you help Champ? Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 21",
-                    "id": "A1946339",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1946339",
-                    "image_link": "https://24petconnect.com/image/718725411"
-                },
-                {
-                    "name": "Snoopy",
-                    "breed": "German Shepherd Dog",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo exposed, needs immediate exit cvacrescue@rivco.Org | Days Out: 21",
-                    "id": "A1946343",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1946343",
-                    "image_link": "https://24petconnect.com/image/720684324"
-                },
-                {
-                    "name": "Poppy",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Poppy is not doing well in shelter environment. Can you help Poppy? Cvacrescue@rivco.Org | Days Out: 28",
-                    "id": "A1944062",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1944062",
-                    "image_link": "https://24petconnect.com/image/719514032"
+                    "name": "Max",
+                    "breed": "Siberian Husky",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: In and out of shelter since 4.20.26 Ask about me. Can you help ? Transferdas@rivco.Org | Days Out: 104",
+                    "id": "A1806817",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1806817",
+                    "image_link": "https://24petconnect.com/image/715541938"
                 },
                 {
                     "name": "Sweetie",
                     "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Sweetie is not doing well in shelter environment. Can you help Sweetie? Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 37",
-                    "id": "A1943988",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1943988",
-                    "image_link": "https://24petconnect.com/image/716602900"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by wednesday 12/16 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 117",
+                    "id": "A1933265",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1933265",
+                    "image_link": "https://24petconnect.com/image/711434434"
                 },
                 {
-                    "name": "Baker",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: MEDICAL | Comments: Parvo exposed, needs immediate exit cvacrescue@rivco.Org | Days Out: 42",
-                    "id": "A1943236",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1943236",
-                    "image_link": "https://24petconnect.com/image/720671493"
-                },
-                {
-                    "name": "Benji",
-                    "breed": "German Shepherd Dog",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Benji has a documented bite history. Needs immediate exit. Can you help? Cvacrescue@rivco.Org | Days Out: 43",
-                    "id": "A1943096",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1943096",
-                    "image_link": "https://24petconnect.com/image/714616213"
-                },
-                {
-                    "name": "Ruth",
-                    "breed": "Belgian Malinois",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Days Out: 51",
-                    "id": "A1941594",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1941594",
-                    "image_link": "https://24petconnect.com/image/717094264"
-                },
-                {
-                    "name": "Saturn",
-                    "breed": "Weimaraner",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Saturn has a documented bite history. Needs immediate exit. Can you help Saturn? Cvacrescue@rivco.Org | Days Out: 54",
-                    "id": "A1936766",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1936766",
-                    "image_link": "https://24petconnect.com/image/714587531"
-                },
-                {
-                    "name": "Celeste",
+                    "name": "Storm",
                     "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Celeste? Celeste is not doing well in shelter environment. Celeste is unable to be co-housed. Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 55",
-                    "id": "A1941214",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1941214",
-                    "image_link": "https://24petconnect.com/image/714231093"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: Behavior. Can you help? Transferdas@rivco.Org | Days Out: 123",
+                    "id": "A1931968",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1931968",
+                    "image_link": "https://24petconnect.com/image/711805553"
                 },
                 {
-                    "name": "Vinny",
+                    "name": "Sterling",
                     "breed": "German Shepherd Dog",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Vinny is not doing well in shelter environment. Can you help Vinny? Cvacrescue@rivco.Org | Days Out: 58",
-                    "id": "A1932477",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1932477",
-                    "image_link": "https://24petconnect.com/image/710716827"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by tuesday 12/15 5pm*** behavior can you help? Transferdas@rivco.Org | Days Out: 125",
+                    "id": "A1932036",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1932036",
+                    "image_link": "https://24petconnect.com/image/712318462"
                 },
                 {
-                    "name": "Seal",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Seal is not doing well in shelter environment. Can you help Seal? Cvacrescue@rivco.Org | Days Out: 63",
-                    "id": "A1938102",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1938102",
-                    "image_link": "https://24petconnect.com/image/717778840"
-                },
-                {
-                    "name": "Flinn",
+                    "name": "Wilma",
                     "breed": "German Shepherd Dog",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Flinn is not doing well in shelter environment. Can you help Flinn? Needs immediate exit. Cvacrescue@rivco.Org | Days Out: 63",
-                    "id": "A1940001",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1940001",
-                    "image_link": "https://24petconnect.com/image/720991684"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by wednesday 12/16 5pm*** medical can you help Wilma? Transferdas@rivco.Org | Days Out: 134",
+                    "id": "A1930617",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1930617",
+                    "image_link": "https://24petconnect.com/image/708944339"
                 },
                 {
-                    "name": "Goliath",
-                    "breed": "Labrador Retriever",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Goliath? He is not doing well in shelter/kennel environment Goliath needs help from a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 65",
-                    "id": "A1939537",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1939537",
-                    "image_link": "https://24petconnect.com/image/713872726"
+                    "name": "Mazzy",
+                    "breed": "Chow Chow",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by wednesday 12/16 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 165",
+                    "id": "A1925770",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1925770",
+                    "image_link": "https://24petconnect.com/image/707602931"
                 },
                 {
-                    "name": "Hopper",
+                    "name": "Maxine",
                     "breed": "Siberian Husky",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Hopper is not doing well in shelter environment. Can you help Hopper? Cvacrescue@rivco.Org | Days Out: 72",
-                    "id": "A1938554",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1938554",
-                    "image_link": "https://24petconnect.com/image/711071933"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: In shelter since 06.01.26 Ask about me. Can you help ? Transferdas@rivco.Org | Days Out: 196",
+                    "id": "A1847341",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1847341",
+                    "image_link": "https://24petconnect.com/image/715544100"
                 },
                 {
-                    "name": "Goomba",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Goomba? Goomba is currently kenneled alone he needs help from a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 72",
-                    "id": "A1926114",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1926114",
-                    "image_link": "https://24petconnect.com/image/719496908"
+                    "name": "Zelda",
+                    "breed": "Siberian Husky",
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: In shelter since 4.20.26 Ask about me. Can you help ? Transferdas@rivco.Org | Days Out: 238",
+                    "id": "A1847343",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1847343",
+                    "image_link": "https://24petconnect.com/image/715544099"
                 },
                 {
-                    "name": "Taz",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Days Out: 72",
-                    "id": "A1929090",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1929090",
-                    "image_link": "https://24petconnect.com/image/721412192"
-                },
-                {
-                    "name": "Comet",
-                    "breed": "Labrador Retriever",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Days Out: 79",
-                    "id": "A1937465",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1937465",
-                    "image_link": "https://24petconnect.com/image/711058653"
-                },
-                {
-                    "name": "Rosie",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help Rosie? Rosie needs help from a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 98",
-                    "id": "A1934509",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1934509",
-                    "image_link": "https://24petconnect.com/image/719996432"
-                },
-                {
-                    "name": "Apollo",
+                    "name": "Athena",
                     "breed": "SHEPHERD",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Can you help Apollo? Apollo is not doing well in shelter/kennel environment. Apollo is looking for a dedicated adopter or rescue. Cvacrescue@rivco.Org | Days Out: 104",
-                    "id": "A1896703",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1896703",
-                    "image_link": "https://24petconnect.com/image/706992350"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: In shelter since 4.20.26 Ask about me. Can you help ? Transferdas@rivco.Org | Days Out: 238",
+                    "id": "A1820594",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1820594",
+                    "image_link": "https://24petconnect.com/image/715029272"
                 },
                 {
-                    "name": "Ivy",
+                    "name": "Rocky",
                     "breed": "Pit Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: SPACE | Comments: Can you help Ivy? Ivy needs help from a dedicated adopter or rescue. Ivy is not doing well in shelter environment. Cvacrescue@rivco.Org | Days Out: 202",
-                    "id": "A1917166",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1917166",
-                    "image_link": "https://24petconnect.com/image/710156325"
-                },
-                {
-                    "name": "Tommy Pickles",
-                    "breed": "Bull Terrier",
-                    "comments": "Located At: Coachella Shelter Kennel | Substatus: BEHAVIOR | Comments: Can you help tommy? Tommy needs help finding immediate placement through adoption or rescue. Tommy has a documented bite history. Cvacrescue@rivco.Org | Days Out: 316",
-                    "id": "A1896701",
-                    "profile_link": "https://24Petconnect.com/RVSDPublicCVAC/Details/RVSD1/A1896701",
-                    "image_link": "https://24petconnect.com/image/720991683"
-                }
-            ]
-        },
-        "san_jacinto_valley": {
-            "shelter_name": "San Jacinto Valley Animal Campus",
-            "city": "San Jacinto",
-            "state": "CA",
-            "total_animals": 20,
-            "animals": [
-                {
-                    "name": "Green Bean",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: MEDICAL | Comments: ** Parvo positive** needs immediate exit, can you help? Sjrescue@rivco.Org | Days Out: 10",
-                    "id": "A1948002",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1948002",
-                    "image_link": "https://24petconnect.com/image/719941110"
-                },
-                {
-                    "name": "Devin",
-                    "breed": "Rottweiler",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Devin is not doing well in the shelter environment. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 11",
-                    "id": "A1947922",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1947922",
-                    "image_link": "https://24petconnect.com/image/720806480"
-                },
-                {
-                    "name": "Joey",
-                    "breed": "Australian Cattle Dog",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Joey is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 13",
-                    "id": "A1947614",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1947614",
-                    "image_link": "https://24petconnect.com/image/721427137"
-                },
-                {
-                    "name": "Bruce",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Bruce is not doing well in the shelter enviornment. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 13",
-                    "id": "A1947718",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1947718",
-                    "image_link": "https://24petconnect.com/image/719365199"
-                },
-                {
-                    "name": "Missy",
-                    "breed": "German Shepherd Dog",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Missy is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 14",
-                    "id": "A1947494",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1947494",
-                    "image_link": "https://24petconnect.com/image/719136488"
-                },
-                {
-                    "name": "Beau",
-                    "breed": "Australian Cattle Dog",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: **Deadline to exit shelter 12/02/26 by 5pm** Beau is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 19",
-                    "id": "A1946626",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1946626",
-                    "image_link": "https://24petconnect.com/image/719999074"
-                },
-                {
-                    "name": "Pierre",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Pierre is not doing well in shelter environment. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 21",
-                    "id": "A1946279",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1946279",
-                    "image_link": "https://24petconnect.com/image/720985629"
-                },
-                {
-                    "name": "Jessica",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Jessica is not doing well in shelter environment. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 22",
-                    "id": "A1946192",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1946192",
-                    "image_link": "https://24petconnect.com/image/719585766"
-                },
-                {
-                    "name": "Hazel",
-                    "breed": "Queensland Heeler",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Walnut is not doing well in shelter environment. Can you help? Transferdas@rivco.Org | Days Out: 27",
-                    "id": "A1936364",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1936364",
-                    "image_link": "https://24petconnect.com/image/716402489"
-                },
-                {
-                    "name": "Argos",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Argo is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 28",
-                    "id": "A1945524",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1945524",
-                    "image_link": "https://24petconnect.com/image/718227262"
-                },
-                {
-                    "name": "Cranberry",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: **Deadline to exit shelter 12/02/26 by 5pm** Cranberry has a documented bite history. Needs immediate exit. Can you help? Sjrescue@rivco.Org sjrescue@rivco.Org | Days Out: 30",
-                    "id": "A1945090",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1945090",
-                    "image_link": "https://24petconnect.com/image/718176191"
-                },
-                {
-                    "name": "Cataleya",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Cataleya is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 33",
-                    "id": "A1944648",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1944648",
-                    "image_link": "https://24petconnect.com/image/716798829"
-                },
-                {
-                    "name": "Mailey",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Mailey is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 35",
-                    "id": "A1944259",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1944259",
-                    "image_link": "https://24petconnect.com/image/718372332"
-                },
-                {
-                    "name": "Dynamite",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: BEHAVIOR | Comments: **Deadline to exit shelter 12/02/26 by 5pm** Dynamite is not doing well in shelter environment. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 37",
-                    "id": "A1936276",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1936276",
-                    "image_link": "https://24petconnect.com/image/714431169"
-                },
-                {
-                    "name": "Chapo",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: **Deadline to exit shelter 12/02/26 by 5pm** Chapo is not doing well in shelter environment. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 39",
-                    "id": "A1943681",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1943681",
-                    "image_link": "https://24petconnect.com/image/719228521"
-                },
-                {
-                    "name": "Scooby",
-                    "breed": "Akita",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Scooby is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 40",
-                    "id": "A1943548",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1943548",
-                    "image_link": "https://24petconnect.com/image/715542151"
-                },
-                {
-                    "name": "Mae",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Mae is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 41",
-                    "id": "A1943367",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1943367",
-                    "image_link": "https://24petconnect.com/image/714469466"
-                },
-                {
-                    "name": "Tito Jr",
-                    "breed": "Pit Bull Terrier",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: BEHAVIOR | Comments: Tito jr has a documented bite history and is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 45",
-                    "id": "A1872668",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1872668",
-                    "image_link": "https://24petconnect.com/image/715440954"
-                },
-                {
-                    "name": "Zuri",
-                    "breed": "Labrador Retriever",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: MEDICAL | Comments: Zuri is a mom nursing puppies, can you help? Sjrescue@rivco.Org | Days Out: 46",
-                    "id": "A1942522",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1942522",
-                    "image_link": "https://24petconnect.com/image/721435019"
-                },
-                {
-                    "name": "Russ",
-                    "breed": "SHEPHERD",
-                    "comments": "Located At: San Jacinto Shelter Kennel | Substatus: SPACE | Comments: Russ is unable to be cohoused. Needs immediate exit. Can you help? Sjrescue@rivco.Org | Days Out: 94",
-                    "id": "A1935157",
-                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD3/A1935157",
-                    "image_link": "https://24petconnect.com/image/708728709"
+                    "comments": "Located At: Riverside Shelter Kennel | Substatus: BEHAVIOR | Comments: ***Deadline. Must exit shelter by wednesday 12/16 5pm*** behavior. Can you help? Transferdas@rivco.Org | Days Out: 338",
+                    "id": "A1895213",
+                    "profile_link": "https://24Petconnect.com/RVSDPublic/Details/RVSD/A1895213",
+                    "image_link": "https://24petconnect.com/image/716371274"
                 }
             ]
         }
